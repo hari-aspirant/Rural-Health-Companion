@@ -20,7 +20,7 @@ def health_check():
 
     return jsonify({
         "status": "running",
-        "application": "Rural Health Companion"
+        "application": "Arogya Saarathi"
     })
 
 

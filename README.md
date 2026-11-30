@@ -1,4 +1,4 @@
-# Rural Health Companion
+# Arogya Saarathi
 
 A multilingual, voice-enabled healthcare access assistant designed to help rural communities in India access essential healthcare information and services.
 
@@ -8,7 +8,7 @@ People in rural communities often face language barriers, limited digital litera
 
 ## Our Solution
 
-Rural Health Companion provides a simple, voice-enabled interface through which users can communicate in their preferred language, receive basic healthcare access guidance, and connect with available healthcare services.
+Arogya Saarathi provides a simple, voice-enabled interface through which users can communicate in their preferred language, receive basic healthcare access guidance, and connect with available healthcare services.
 
 ## Key Features
 
