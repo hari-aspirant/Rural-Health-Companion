@@ -1,0 +1,7 @@
+services:
+  rural-health-companion:
+    build: .
+    container_name: rural-health-companion
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
