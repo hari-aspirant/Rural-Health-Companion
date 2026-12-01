@@ -73,7 +73,7 @@ Arogya-Saarathi/
 **Step 1: Clone the repository**
 
 ```bash
-git clone https://github.com/dattukanakagiri-11/Arogya-Saarathi.git
+git clone (https://github.com/hari-aspirant/Rural-Health-Companion)
 ```
 
 **Step 2: Navigate to the project directory**
